@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#070711"/>
+  <rect x="1" y="1" width="30" height="30" rx="7" stroke="url(#border)" stroke-width="1"/>
+  <!-- Brain circuit icon simplified -->
+  <circle cx="16" cy="16" r="6" stroke="#4f9ef8" stroke-width="1.5" fill="none"/>
+  <circle cx="16" cy="16" r="2" fill="#a855f7"/>
+  <!-- Orbit dots -->
+  <circle cx="16" cy="8" r="1.5" fill="#4f9ef8"/>
+  <circle cx="24" cy="20" r="1.5" fill="#f97316"/>
+  <circle cx="8" cy="20" r="1.5" fill="#a855f7"/>
+  <!-- Lines -->
+  <line x1="16" y1="10" x2="16" y2="14" stroke="#4f9ef8" stroke-width="1" opacity="0.6"/>
+  <line x1="22" y1="19" x2="19" y2="17.5" stroke="#f97316" stroke-width="1" opacity="0.6"/>
+  <line x1="10" y1="19" x2="13" y2="17.5" stroke="#a855f7" stroke-width="1" opacity="0.6"/>
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f9ef8" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+</svg>
