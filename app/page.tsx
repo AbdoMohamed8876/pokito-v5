@@ -396,10 +396,8 @@ function ModelResponsePanel({
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             components={{
-              code: CodeBlock as React.ComponentType<{
-                inline?: boolean; className?: string; children?: React.ReactNode;
-                [k: string]: unknown
-              }>,
+              // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              code: CodeBlock as any,
             }}
           >
             {response.text}
